@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "valid_until_unix": 1796601600,
-  "ads_enabled": false,
+  "valid_until_unix": 1798351200,
+  "ads_enabled": true,
   "platforms": {
-    "android": false,
+    "android": true,
     "ios": false
   },
   "formats": {
-    "rewarded": false,
+    "rewarded": true,
     "interstitial": false
   }
 }
